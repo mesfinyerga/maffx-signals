@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: maffx-signals-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python main.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.12
+      - key: DATABASE_URL
+        fromDatabase:
+          name: maffx-db
+          property: connectionString
+    autoDeploy: false
+
+databases:
+  - name: maffx-db
+    databaseName: maffx_signals
+    user: maffx_user

@@ -1,0 +1,17 @@
+🔗 DIRECT LINK TO YOUR BOT:
+
+https://t.me/maffx_bot
+
+📱 INSTRUCTIONS:
+1. Click this link or copy-paste it into your browser
+2. It will open Telegram and take you directly to your bot
+3. Click "START" button
+4. Send /start command
+5. Try /demo to see a sample signal
+
+If the link doesn't work, search manually in Telegram for: @maffx_bot
+
+Bot Details:
+- Name: MaffFx Bot
+- Username: @maffx_bot
+- ID: 8372352778
